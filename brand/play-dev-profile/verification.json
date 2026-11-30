@@ -1,0 +1,66 @@
+[
+  {
+    "file": "dev_icon_512_a.png",
+    "width": 512,
+    "height": 512,
+    "mode": "RGB",
+    "bytes": 173091,
+    "jpeg_quality": null
+  },
+  {
+    "file": "dev_icon_512_b.png",
+    "width": 512,
+    "height": 512,
+    "mode": "RGB",
+    "bytes": 181022,
+    "jpeg_quality": null
+  },
+  {
+    "file": "dev_icon_512_c.png",
+    "width": 512,
+    "height": 512,
+    "mode": "RGB",
+    "bytes": 172617,
+    "jpeg_quality": null
+  },
+  {
+    "file": "dev_header_4096x2304_a.jpg",
+    "width": 4096,
+    "height": 2304,
+    "mode": "RGB",
+    "bytes": 392010,
+    "jpeg_quality": 90
+  },
+  {
+    "file": "dev_header_4096x2304_b.jpg",
+    "width": 4096,
+    "height": 2304,
+    "mode": "RGB",
+    "bytes": 375249,
+    "jpeg_quality": 90
+  },
+  {
+    "file": "dev_header_4096x2304_c.jpg",
+    "width": 4096,
+    "height": 2304,
+    "mode": "RGB",
+    "bytes": 374060,
+    "jpeg_quality": 90
+  },
+  {
+    "file": "dev_icon_512.png",
+    "width": 512,
+    "height": 512,
+    "mode": "RGB",
+    "bytes": 173091,
+    "same_as": "dev_icon_512_a.png"
+  },
+  {
+    "file": "dev_header_4096x2304.jpg",
+    "width": 4096,
+    "height": 2304,
+    "mode": "RGB",
+    "bytes": 375249,
+    "same_as": "dev_header_4096x2304_b.jpg"
+  }
+]

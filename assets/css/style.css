@@ -270,3 +270,7 @@ section { padding: 88px 0; }
   .nav { gap: 12px; }
   .nav a[href$="#contact"] { display: none; }
 }
+
+/* brand mark image */
+img.brand-mark { display: block; width: 28px; height: 28px; box-shadow: 3px 3px 0 #a3791b; image-rendering: auto; }
+@media (max-width: 420px) { img.brand-mark { width: 24px; height: 24px; } }

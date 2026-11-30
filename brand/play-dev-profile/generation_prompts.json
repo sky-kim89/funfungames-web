@@ -1,0 +1,42 @@
+{
+  "method": "built-in image_gen",
+  "brand_source": "D:/project/funfungames-web/assets/css/style.css and live https://funfungamesstudio.com/ visually inspected",
+  "assets": [
+    {
+      "kind": "icon",
+      "name": "dev_icon_512_a.png",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-8148b3de-df04-47d6-884f-7be18a84a055.png",
+      "prompt": "Use case: logo-brand. Single square Google Play studio icon for FunFunGames matching existing website identity exactly: dark navy #0d1019 background, centered golden #f2c14e square tile with modest 4px-style softened corners and a crisp dark brown #1b1405 uppercase F in thick bold pixel bitmap lettering. Existing website logo is a golden F tile with hard offset shadow #a3791b. Preserve that identity. Tile entirely within middle 62% of canvas, hard offset golden-brown shadow, extremely simple bold clean mark. Crisp large pixel steps on letter, no texture, no gradients, no 3D glossy look, no surrounding decorations, no additional words. Opaque background. Readable at 48px, circular crop safe."
+    },
+    {
+      "kind": "icon",
+      "name": "dev_icon_512_b.png",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-a30527f0-ec1b-4e1b-9430-c3cda0df068c.png",
+      "prompt": "Use case: logo-brand. Square developer studio icon matching FunFunGames dark pixel-art website. Full bleed solid golden yellow #f2c14e background, bold centered dark navy #141927 interlocking ff monogram in friendly thick pixel bitmap style, stair-step rounded corners on chunky letterforms, subtle hard brown #a3791b offset shadow only. Symbol fully inside central 62% of canvas with ample clean background margins. 2-3 colors, no lavender, no glossy 3D, no grain, no fine detail, no decorative text. Just ff, very legible at 48px. Pixel indie game studio, charming and professional."
+    },
+    {
+      "kind": "icon",
+      "name": "dev_icon_512_c.png",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-ceb96364-c525-4ffe-a266-8e1ee2300117.png",
+      "prompt": "Use case: logo-brand. Square FunFunGames studio developer icon, existing website dark navy #0d1019 and golden #f2c14e palette. Friendly golden pixel-art game block symbol with an uppercase dark F recessed into front face; minimal almost-flat isometric block with only a narrow golden-brown #a3791b right side, a few large stair-step corners and dark F bitmap typography. No face, no other letters. Entire block and shadow inside middle 62% of canvas, full opaque navy background, clean empty margins. Crisp vector-like pixel style, not soft glossy 3D, no texture, no noise, instantly recognizable at 48px."
+    },
+    {
+      "kind": "header",
+      "name": "dev_header_4096x2304_a.jpg",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-bfd260a4-2053-40e1-8802-fccbbcba5ee5.png",
+      "prompt": "Use case: ads-marketing. Single wide 16:9 Google Play developer page header for FunFunGames. Match the ACTUAL studio website: deep navy #0d1019 ground, layered #141927 and #1a2133, golden #f2c14e highlight, brown #a3791b hard shadows, crisp chunky pixel art and bitmap letterforms. Supporting image is the existing F tile brand interpretation, preserve the uppercase F tile identity. Cheerful small indie pixel game studio. Main branding entirely inside horizontal central 60% and vertical central 50%, center the tile and keep it small enough for crop-safe banner; outer edges only optional decoration. No characters or real game IP, no slogans, no promotional claims, no watermark, no glossy candy 3D. Clean controlled colors and readable simple silhouette. Composition A: airy dark navy constellation of chunky pixel-art game objects: gold stars, a small gold treasure box, lavender puzzle blocks, simple music note and square coins, orbiting central golden F tile. No other lettering at all. Restrained number of objects, central F within middle 22% width and 36% height, object orbit inside middle 60% width and 50% height. Corners mostly quiet navy with tiny subdued squares. Flat pixel shapes, charming gold highlights, crisp offset shadows."
+    },
+    {
+      "kind": "header",
+      "name": "dev_header_4096x2304_b.jpg",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-a2b0f4c6-528d-4919-bde1-65d998623f42.png",
+      "prompt": "Use case: ads-marketing. Single wide 16:9 Google Play developer page header for FunFunGames. Match the ACTUAL studio website: deep navy #0d1019 ground, layered #141927 and #1a2133, golden #f2c14e highlight, brown #a3791b hard shadows, crisp chunky pixel art and bitmap letterforms. Supporting image is the existing F tile brand interpretation, preserve the uppercase F tile identity. Cheerful small indie pixel game studio. Main branding entirely inside horizontal central 60% and vertical central 50%, center the tile and keep it small enough for crop-safe banner; outer edges only optional decoration. No characters or real game IP, no slogans, no promotional claims, no watermark, no glossy candy 3D. Clean controlled colors and readable simple silhouette. Composition B: deep navy subtle geometric panels like website game cards. A central horizontal studio lockup with golden F tile to left of exactly 'funfun games' in cream #eef1f7 chunky pixel bitmap lettering on ONE line, wordmark and tile together no wider than 44% canvas and no taller than 24%. Around lockup a few large pixel puzzle pieces, toy chest, stars and music note in gold and restrained lavender, all sparse and secondary. Clean crisp edges, wide breathing room, readable and mature playful pixel identity."
+    },
+    {
+      "kind": "header",
+      "name": "dev_header_4096x2304_c.jpg",
+      "source": "C:\\Users\\ys_p\\.codex\\generated_images\\01a21d99-9b0d-7ae2-ac9a-72b1ce4bacb5\\exec-fe195f00-0b7a-44c3-b425-24fd55f2bec6.png",
+      "prompt": "Use case: ads-marketing. Single wide 16:9 Google Play developer page header for FunFunGames. Match the ACTUAL studio website: deep navy #0d1019 ground, layered #141927 and #1a2133, golden #f2c14e highlight, brown #a3791b hard shadows, crisp chunky pixel art and bitmap letterforms. Supporting image is the existing F tile brand interpretation, preserve the uppercase F tile identity. Cheerful small indie pixel game studio. Main branding entirely inside horizontal central 60% and vertical central 50%, center the tile and keep it small enough for crop-safe banner; outer edges only optional decoration. No characters or real game IP, no slogans, no promotional claims, no watermark, no glossy candy 3D. Clean controlled colors and readable simple silhouette. Composition C: a cheerful pixel-art game workshop floating in dark navy space. Central golden F block with a tiny cluster of golden star, lavender puzzle block and a golden box, arranged as a compact almost-flat pixel isometric island, core wholly inside middle 48% width and 44% height. Sparse gold pixel sparkles and layered navy squares dissolve toward the margins. No words other than the F tile. Pleasant bright gold focal point on calm dark background, precise low-detail shapes, substantial negative space."
+    }
+  ]
+}
