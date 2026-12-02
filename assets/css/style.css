@@ -274,3 +274,8 @@ section { padding: 88px 0; }
 /* brand mark image */
 img.brand-mark { display: block; width: 28px; height: 28px; box-shadow: 3px 3px 0 #a3791b; image-rendering: auto; }
 @media (max-width: 420px) { img.brand-mark { width: 24px; height: 24px; } }
+
+/* wide key-art hero (store feature graphic, 1024x500) */
+.game-hero .media.wide { aspect-ratio: 1024 / 500; max-height: none; }
+.game-hero .media.wide::after { height: 22%; }
+@media (max-width: 640px) { .game-hero .media.wide { aspect-ratio: 1024 / 500; } }
